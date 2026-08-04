@@ -4,3 +4,4 @@ This repository demonstrates a basic Git workflow for IT3130.
 ## Files- HelloWorld.html - a small web page used to practise version control- README.md - project documentation
 ## Commands practised
 git init, git status, git add, git diff, git commit, git log, git remote, git push
+## I learned how to work with git and github through this lab sheet and it help me to enhance and refresh my knowledge and the understand the difference between git anf gitHub
